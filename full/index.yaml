@@ -1,0 +1,13 @@
+title: Room Sensor Interface
+subtitle: Sample specification
+document_name: room-sensor-interface
+author: Sample Working Group
+version: 1.0
+status: Draft
+publish_date: 2026-12-01
+files:
+  - introduction.md
+  - overview.md
+  - data-model.md
+  - messages.md
+  - appendices.md
