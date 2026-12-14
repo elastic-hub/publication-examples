@@ -1,3 +1,4 @@
+---
 title: My Document
 document_name: my-document
 version: 0.1
@@ -5,3 +6,4 @@ status: Draft
 files:
   - introduction.md
   - requirements.md
+---
