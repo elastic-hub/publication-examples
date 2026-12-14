@@ -107,6 +107,6 @@ The server answers with the time of the measurement it stored:
 
 ### Errors
 
-When the server cannot store a measurement, it answers with a code from [Table Error codes](). Alternatively, see [Appendix A. Error codes](#appendix-a-error-codes) and [A.1. Sending a measurement again](#a1-sending-a-measurement-again).
+When the server cannot store a measurement, it answers with a code from [Table Error codes](). Alternatively, see [Appendix A. Error codes](#appendix-error-codes) and [A.1. Sending a measurement again](#sending-a-measurement-again).
 
 
