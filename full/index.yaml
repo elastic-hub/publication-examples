@@ -8,5 +8,6 @@ status: Draft
 publish_date: 2026-12-01
 files:
   - full-document.md
+  - chapters/operation.md
   - appendices.md
 ---

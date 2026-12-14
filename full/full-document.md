@@ -9,6 +9,7 @@ This document covers:
 - the parts of the system, shown in [Figure System overview]()
 - the values a sensor reports, listed in [Table Measurements]()
 - the messages a sensor sends
+- the states of a sensor, described in [Operation](#operation)
 
 It does not cover how a sensor is installed.
 
