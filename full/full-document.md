@@ -107,6 +107,6 @@ The server answers with the time of the measurement it stored:
 
 ### Errors
 
-When the server cannot store a measurement, it answers with a code from [Table Error codes](). Alternataively, visit the [Appendix Error codes](#appendix-error-codes) for more details. Or with the appendix reference (a) [Appendix Error codes](#appendix-a-error-codes), or with the appendix reference (b) [Appendix Error codes](#appendix-a1-error-codes).
+When the server cannot store a measurement, it answers with a code from [Table Error codes](). Alternataively, visit the [Appendix Error codes](#appendix-error-codes) for more details. Or with the appendix reference (a) [Appendix Error codes](#appendix-a-error-codes), or with the appendix reference (b) [Appendix Sending a Measurement Again](#appendix-a1-sending-a-measurement-again).
 
 
