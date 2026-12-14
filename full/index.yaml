@@ -7,9 +7,6 @@ version: 1.0
 status: Draft
 publish_date: 2026-12-01
 files:
-  - introduction.md
-  - overview.md
-  - data-model.md
-  - messages.md
+  - full-document.md
   - appendices.md
 ---
