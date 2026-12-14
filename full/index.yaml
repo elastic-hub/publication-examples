@@ -1,3 +1,4 @@
+---
 title: Room Sensor Interface
 subtitle: Sample specification
 document_name: room-sensor-interface
@@ -11,3 +12,4 @@ files:
   - data-model.md
   - messages.md
   - appendices.md
+---
