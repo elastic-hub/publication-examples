@@ -28,9 +28,11 @@ Removing your repository only disconnects it from the public tool. We do not cha
 
 Your content stays yours. The documents built from your repository belong to their authors, not to Elastic Hub, even though they are shown under `elastichub.io`. Showing them does not mean that we wrote, checked or approve them.
 
-Your repository is public on GitHub, and the public tool shows only what you already made public there, as HTML and PDF documents. The public tool does not keep a copy of your repository: it reads your files from GitHub when it builds your documents.
+Your repository is public on GitHub, and the public tool shows only what you already made public there, as HTML and PDF documents. To build them, the public tool keeps a copy of your repository on our servers, with its history and the details of its commits, and it keeps the documents that it builds. Our [privacy notice](https://elastichub.io/privacy) says what it keeps and for how long.
 
-So that we can do this, you give Elastic Hub a free, worldwide, non-exclusive license to read, copy, convert and show your content on the public tool, for as long as your repository is connected. This license ends when your repository is removed from the public tool. You can end it at any time by making your repository private or deleting it, or by asking us to remove it.
+So that we can do this, you give Elastic Hub a free, worldwide, non-exclusive license to read, copy, store, convert and show your content on the public tool, for as long as your repository is connected. When your repository is removed from the public tool, we stop showing your content, and this license ends. Copies may remain on our servers and in our backups until they are deleted, but we do not show or use them.
+
+To end this license, ask us to remove your repository. Making your repository private or deleting it on GitHub does not, by itself, remove what the public tool already shows.
 
 ## 6. What you may add
 
