@@ -1,6 +1,3 @@
----
-layout: doc
----
 ## Introduction
 
 This document describes how a room sensor sends its measurements to a server. The sensor and the server are invented: use this document to see how each part is written, then replace the content with your own.
